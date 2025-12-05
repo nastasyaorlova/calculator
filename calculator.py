@@ -3,7 +3,7 @@ import pandas as pd
 
 st.set_page_config(page_title="Фракционный балл ВШЭ", layout="centered")
 
-st.title("Калькулятор фракционного фб ВШЭ")
+st.title("Калькулятор фракционного балла ВШЭ")
 
 st.markdown("""
 Методика: 
